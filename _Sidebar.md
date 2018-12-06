@@ -1,5 +1,5 @@
-[Home](/)
-
+[Home(GITHUB DASHBOARD)](/)
+[Wiki Home](https://github.com/kcomain/kcomain.github.io/wiki)
 ***
 WHAT
 
